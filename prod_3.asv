@@ -1,0 +1,23 @@
+function [B] = prod_3(A,M)
+	% Perform the x_3 product between A and M
+	% Input
+	%   - A: l x m x n tensor
+	%   - M: n x n invertible matrix
+	% Output:
+	%   - B: l x m x n tensor
+
+	l = size(A,1);
+	m = size(A,2);
+	n = size(A,3);
+
+	A3 = zeros(n, m*l);
+	for i = 1:m
+		A3(:,)
+	
+	B = zeros(l, m, n); % Initialize the output tensor B
+	for i = 1:l
+		for j = 1:m
+			B(i, j, :) = squeeze(A(i, j, :))' * M; % Compute the x_3 product
+		end
+	end
+end

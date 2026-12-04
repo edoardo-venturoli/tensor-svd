@@ -1,0 +1,36 @@
+function [U,S,V] = t_SVD_fourier(A)
+	% Permors the t-SVD with Fourier domain computation.
+	% Input:
+	%	- A: tensor l x m x n
+	% Output:
+	%	- U: tensor l x l x n orthogonal
+	%	- S: tensor l x m x n f-diagonal
+	%	- V: tensor m x m x n orthogonal
+	
+	l = size(A,1);
+	m = size(A,2);
+	n = size(A,3);
+	
+	U = tenzeros(l,l,n);
+	S = tenzeros(l,m,n);
+	V = tenzeros(m,m,n);
+
+	A = double(A);
+	Af = fft(A,[],3);
+
+	for i = 1 : n
+		[Uf,Sf,Vf] = svd(Af(:,:,i));
+		Um(:,:,i) = Uf;
+		Sm(:,:,i) = Sf;
+        Vm(:,:,i) = Vf;
+	end
+	Uif = ifft(Um,[],3);
+	Sif = ifft(Sm,[],3);
+	V = ifft(V,[],3);
+
+	for i = 1 : n
+		U(:,:,i) = U(:,:,i);
+		S(:,:,i) = S(:,:,i);
+		V(:,:,i) = V(:,:,i);
+end
+
