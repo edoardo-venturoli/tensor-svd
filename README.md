@@ -4,7 +4,7 @@
 Project for the course Numerical Linear Algebra, MSc in Mathematics, University of Milano-Bicocca (academic year 2025/26).
 Authors: Edoardo Venturoli, Linda Ferrari, Chiara Frontini.
 
-A study of the singular value decomposition for third-order tensors, with two applications. All code is written in MATLAB. The full report is in `report.pdf`.
+A study of the singular value decomposition for third-order tensors, with two applications. All code is written in MATLAB. The full report is in `progetto_NLA.pdf`.
 
 ## Theory
 - **t-product** and tubal algebra (via block circulant matrices and the FFT)
@@ -50,7 +50,7 @@ MATLAB (the video is loaded with `VideoReader('traffic.mj2')`).
 Progetto per il corso di Numerical Linear Algebra, Laurea Magistrale in Matematica, Università di Milano-Bicocca (a.a. 2025/26).
 Autori: Edoardo Venturoli, Linda Ferrari, Chiara Frontini.
 
-Studio della decomposizione ai valori singolari per tensori del terzo ordine, con due applicazioni. Tutto il codice è in MATLAB. La relazione completa (in inglese) è in `report.pdf`.
+Studio della decomposizione ai valori singolari per tensori del terzo ordine, con due applicazioni. Tutto il codice è in MATLAB. La relazione completa (in inglese) è in `progetto_NLA.pdf`.
 
 ## Teoria
 - **t-prodotto** e algebra tubale (tramite matrici circolanti a blocchi e FFT)
